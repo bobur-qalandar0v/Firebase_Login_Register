@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059965911391",
+    "project_id": "fir-register-f0fef",
+    "storage_bucket": "fir-register-f0fef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059965911391:android:59d842c2feba7192ff36ea",
+        "android_client_info": {
+          "package_name": "com.example.firebaseregister"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYq74-DvU7ITfjDFlsKNA0cBoRUJ4O_-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
